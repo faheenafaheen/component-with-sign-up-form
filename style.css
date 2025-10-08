@@ -1,0 +1,232 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --Red-400: hsl(0, 100%, 74%);
+    --Green-400: hsl(154, 59%, 51%);
+    --Purple-700: hsl(248, 32%, 49%);
+    --Gray-900: hsl(249, 10%, 26%);
+    --Purple-350: hsl(246, 25%, 77%);
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+}
+
+.wrapper {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    background: url('images/bg-intro-desktop.png');
+    background-color: var(--Red-400);
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+    padding: 20px;
+    width: 100vw;
+    /* max-width: 1100px; */
+}
+
+.wrapper-container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 5rem;
+
+}
+
+.intro {
+    flex: 1;
+    width: 400px;
+    color: white;
+}
+
+.intro p {
+    font-size: 0.75rem;
+}
+
+.form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    width: 400px;
+    flex: 1;
+}
+
+.trial {
+    background-color: var(--Purple-700);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 1px 4px 5px rgba(81, 80, 80, 0.5);
+}
+
+.trial p {
+    font-size: 0.65rem;
+    color: white;
+    font-weight: 600;
+    text-align: center;
+}
+
+.trial span {
+    color: var(--Purple-350);
+    font-weight: 400;
+}
+
+.form {
+    text-align: center;
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    margin-top: 10px;
+}
+
+form input {
+    width: 90%;
+    padding: 10px;
+    border: 1px solid hsl(254, 53%, 91%);
+    border-radius: 5px;
+    outline: none;
+    font-weight: 600;
+    font-size: 0.75rem;
+}
+
+input:focus {
+    border: 2px solid var(--Purple-350);
+}
+
+button {
+    padding: 10px;
+    width: 90%;
+    background-color: var(--Green-400);
+    border: 2px solid hsl(154, 59%, 51%);
+    box-shadow: 1px 2px 1px hsl(154, 60%, 40%);
+    border-radius: 5px;
+    text-transform: uppercase;
+    font-size: 0.65rem;
+    color: white;
+}
+
+.terms {
+    color: var(--Purple-350);
+    font-size: 0.45rem;
+}
+
+.terms span {
+    color: var(--Red-400);
+    font-weight: 700;
+}
+
+/* text under input box */
+.input-group.error {
+    font-size: 10px;
+    text-align: left;
+    margin: 2px auto;
+    width: 90%;
+    color: var(--Red-400);
+}
+
+/* text under input box */
+.input-group.success {
+    font-size: 10px;
+    text-align: left;
+    margin: 2px auto;
+    width: 90%;
+    /* color:green; */
+}
+
+/* input box color*/
+.input-group.error input {
+    border-color: var(--Red-400);
+}
+
+/* input box color*/
+.input-group.success input {
+    border-color: green;
+}
+
+@media screen and (max-width:750px) {
+    .wrapper-container {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem;
+        align-items: center;
+        width: 100%;
+        padding: 20px;
+    }
+
+    .wrapper {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        background: url('images/bg-intro-mobile.png');
+        background-color: var(--Red-400);
+        background-repeat: no-repeat;
+        background-size: cover;
+    }
+
+    .intro h1 {
+        text-align: center;
+        width: 100%;
+    }
+    .intro p{
+        text-align: center;
+    }
+}
+
+@media screen and (max-width:475px) and (min-width:355px){
+    .wrapper{
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 15px; /* smaller padding to avoid overflow */
+    }
+
+    .wrapper-container{
+        display: flex;
+        flex-direction: column;
+        text-align: center;
+        gap:1rem;
+    }
+
+    .intro h1{
+        text-align: center;
+    }
+
+    .intro p{
+        font-size: 0.9rem;
+        text-align: center;
+        padding: 10px 10px 0px 10px;
+    }
+
+    .form-container{
+        padding: 10px;
+    }
+
+    .trial {
+        padding: 20px;
+    }
+
+    .trial p{
+        font-size: 0.75rem;
+    }
+
+    button{
+        font-size: 0.75rem;
+    }
+
+    .terms p{
+        font-size: 0.6rem;
+    }
+
+}
